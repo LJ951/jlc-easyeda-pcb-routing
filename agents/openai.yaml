@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创EDA布线规则"
+  short_description: "按嘉立创EDA和JLCPCB制造能力执行PCB布线规则。"
+  default_prompt: "使用嘉立创EDA布线规则检查或指导PCB布线。"
